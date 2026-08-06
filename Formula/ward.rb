@@ -1,9 +1,8 @@
 class Ward < Formula
   desc "Menu-bar utility for things macOS makes hard"
   homepage "https://github.com/shelupets89/ward"
-  url "https://github.com/shelupets89/ward/archive/refs/heads/feature-homebrew-tap.tar.gz"
-  version "0.2.0"
-  sha256 "c2c72d8c8a2df69fe4718893c73618022b964f12fc6f66734de3eb9144310938"
+  url "https://github.com/shelupets89/ward/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "0504fd3e9e5ef756681868a8683d5479dda1fec255d86e68c094c6588f751669"
 
   # Deliberately no `head` spec. Everything else here exists to pin one
   # checksummed tarball, and `--HEAD` would offer an unpinned path around that.
@@ -46,8 +45,12 @@ class Ward < Formula
 
       Ward is ad-hoc signed, and macOS ties an Accessibility grant to the exact
       binary it was given. Every upgrade rebuilds Ward into a new one, so
-      Cleaning Mode needs Accessibility re-granted after each upgrade:
+      Cleaning Mode needs Accessibility granted again afterwards, under
       System Settings -> Privacy & Security -> Accessibility.
+
+      Remove the old Ward entry with "-" and add it back. Do not just flip its
+      switch: the stale entry goes on showing itself as enabled while granting
+      nothing, because it still names the previous build.
     EOS
   end
 
