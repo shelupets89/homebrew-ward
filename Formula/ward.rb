@@ -1,8 +1,8 @@
 class Ward < Formula
   desc "Menu-bar utility for things macOS makes hard"
   homepage "https://github.com/shelupets89/ward"
-  url "https://github.com/shelupets89/ward/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "873cbae271d002c34d64c86940288d534ecf1be8ffdfbdde03721ab4fdbe6dbe"
+  url "https://github.com/shelupets89/ward/archive/refs/tags/v0.3.1.tar.gz"
+  sha256 "b9671a9899840358b858b709557d4907bcaba52ec32d89352db154e2fcc39209"
   license "MIT"
 
   # Deliberately no `head` spec. Everything else here exists to pin one
